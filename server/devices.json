@@ -1,0 +1,17 @@
+[
+  {
+    "uuid": "9e17e929-da0b-455e-a667-a9a5fb87b8af",
+    "name": "Kiosk 1",
+    "mode": "kiosk"
+  },
+  {
+    "uuid": "2369a1e3-2541-4c65-9f49-741b89247abc",
+    "name": "Kiosk 2",
+    "mode": "kiosk"
+  },
+  {
+    "uuid": "ccdb08d5-f7ae-43b3-bdeb-101c74dc64b7",
+    "name": "Camera kiosk 1",
+    "mode": "camera"
+  }
+]

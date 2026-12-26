@@ -1,0 +1,24 @@
+{
+  "name": "qrcode-auth",
+  "private": true,
+  "workspaces": [
+    "server",
+    "app"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,app \"npm run dev -w server\" \"npm run dev -w app\"",
+    "build": "npm run build -w app",
+    "test": "npm test -w server",
+    "lint": "oxlint app server",
+    "format": "prettier --write app server",
+    "check": "prettier --check app server && npm run lint && npm test && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "oxlint": "^1.99.0",
+    "prettier": "^3.10.3"
+  }
+}
